@@ -1,6 +1,6 @@
 # CSE360 - Introduction to Mobile Robots
 
-# Lab 2 - Sending Movement Commands to the Moorebot**
+# Lab 2 - Sending Movement Commands to the Moorebot
 
 **Due Date: 4/3/2024 EOD**
 
