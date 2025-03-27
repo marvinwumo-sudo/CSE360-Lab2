@@ -21,6 +21,8 @@ Since our robot has mecanum wheels, it can also move diagonally and pivot around
 
 ### Task: Sending Twist Messages to the Robot
 
+[rostopic docs](https://wiki.ros.org/rostopic)
+
 1. Ensure that the robot is powered on and broadcasting its network.
 2. Connect to the robot's ROS network from your computer.
 3. Open a terminal and run the following command to check that the `/cmd_vel` topic is available:
