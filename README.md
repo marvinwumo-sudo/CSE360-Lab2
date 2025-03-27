@@ -6,7 +6,7 @@
 
 ### Background: Understanding `geometry_msgs/Twist`
 
-In ROS, robot movement is typically controlled using the `geometry_msgs/Twist` message type. This message is used to specify linear and angular velocity for a robot in three-dimensional space. The message contains two key components:
+In ROS, robot movement is typically controlled using the [`geometry_msgs/Twist`](https://docs.ros.org/en/noetic/api/geometry_msgs/html/index-msg.html) message type. This message is used to specify linear and angular velocity for a robot in three-dimensional space. The message contains two key components:
 
 - `linear`: Specifies movement along the x, y, and z axes.
 - `angular`: Specifies rotational movement around the x, y, and z axes.
