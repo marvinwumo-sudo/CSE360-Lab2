@@ -77,5 +77,8 @@ To systematically test different combinations of linear and angular velocities, 
 4. **Record observations**: Fill in the `Observed Behavior` column with notes on how the robot actually moved.
 5. **Analyze discrepancies**: If the observed behavior differs from the expected behavior, try to determine why.
 
- -----Linear.x is expected to control the forward and backward movement. However the observed behavior is reversed. It may because the inbeded code in the program and the instruction don't align with each other.
+ ```
+ Linear.x is expected to control the forward and backward movement. However the observed behavior is reversed. It may because the inbeded code in the program and the instruction don't align with each other.
+ ```
+
 6. **Adjust values if necessary**: Experiment with different magnitudes and combinations to refine your understanding of the robot’s response.
