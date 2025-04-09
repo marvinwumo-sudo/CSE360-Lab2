@@ -56,17 +56,26 @@ To systematically test different combinations of linear and angular velocities, 
    
    | Test # | linear.x | linear.y | angular.z | Expected Behavior | Observed Behavior |
    |--------|---------|---------|---------|-----------------|-----------------|
-   | 1      | 0.5     | 0.0     | 0.0     | Forward         |                 |
-   | 2      | 0.0     | 0.5     | 0.0     | Sideways        |                 |
-   | 3      | 0.0     | 0.0     | 0.5     | Rotate          |                 |
-   | ...    | ...     | ...     | ...     | ...             | ...             |
+   | 1      | 0.5     | 0.0     | 0.0     | Forward         |      Sideways to the right           |
+   | 2      | 0.0     | 0.5     | 0.0     | Sideways        |          Forward       |
+   | 3      | 0.0     | 0.0     | 0.5     | Rotate          |         Rotate        |
+
 
 2. **Test the following increments for each parameter:**
    - `linear.x`: [-1.0, -0.5, 0.0, 0.5, 1.0]
    - `linear.y`: [-1.0, -0.5, 0.0, 0.5, 1.0]
    - `angular.z`: [-1.0, -0.5, 0.0, 0.5, 1.0]
 
+   | Test # | linear.x | linear.y | angular.z | Expected Behavior | Observed Behavior |
+   |--------|---------|---------|---------|-----------------|-----------------|
+   | 1      | -1.0     |  -1.0       | -1.0       | Left and backward and clockwise       |      Left and back and clockwise           |
+   | 2      | -0.5   | -0.5    |  0.5   | Left and backward and counterclockwise      |         Left and back and counterclockwise      |
+   | 3      | -0.5  | 0.5  |  -0.5  | Left and forward and clockwise     |        Left and forward and clockwise        |
+   | 4      | -0.5     | 0.5     | 0.5   | Left and forward and counterclockwise         |         Left and forward and counterclockwise       |
+   | 5      | 0.5   | -0.5   | 0.0    | Right and backward        |        Right and backward     |
 3. **Execute each test case**: Using `rostopic pub`, apply each set of values to `/cmd_vel`.
 4. **Record observations**: Fill in the `Observed Behavior` column with notes on how the robot actually moved.
 5. **Analyze discrepancies**: If the observed behavior differs from the expected behavior, try to determine why.
+
+ -----Linear.x is expected to control the forward and backward movement. However the observed behavior is reversed. It may because the inbeded code in the program and the instruction don't align with each other.
 6. **Adjust values if necessary**: Experiment with different magnitudes and combinations to refine your understanding of the robot’s response.
